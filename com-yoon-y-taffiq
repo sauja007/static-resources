@@ -1,1 +1,13 @@
-tiY4kThZdFcDPF2ZhqEDmAZ0ylU9lPAKf3LtTB7vnTDI2UQ1KWvOGhe4VOykaINmtya2M6k6fwiEvIVjG2Ne020HRK+6XL59FvdXtl153F2S7DhbJJ5tGxUE89nkzrhlTiQp91aPKuCjkSOnP89uTTmB9s4j+imW0BU/iUFoJzIxttDG9ZJ5DvGpS/TC8VsP7TDMdpDDuYwr9bN2TvUkI2hTqdR64/MsquORHVTAtRWQhxrO41wfjmkKb+yiJ4/p+0eW2O6XovFvx3rgoygX2Q==
+{
+  "audio": {
+    "masterVolume": 0.8,
+    "bgmVolume": 0.6,
+    "sfxVolume": 1.0,
+    "muted": false
+  },
+  "gameplay": {
+    "language": "en",
+    "difficulty": "normal",
+    "showTutorial": true
+  }
+}
