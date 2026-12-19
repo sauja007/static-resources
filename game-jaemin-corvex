@@ -1,0 +1,13 @@
+{
+  "audio": {
+    "masterVolume": 0.8,
+    "bgmVolume": 0.6,
+    "sfxVolume": 1.0,
+    "muted": false
+  },
+  "gameplay": {
+    "language": "en",
+    "difficulty": "normal",
+    "showTutorial": true
+  }
+}
