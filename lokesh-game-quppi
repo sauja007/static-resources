@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "openby": false,
+  "transport": {
+    "requestFunction": "vtNativeCall",
+    "logFunction": "vtLogMessage",
+    "handlerNameGlobal": "vtMessage",
+    "hostObjectParts": [
+      "web",
+      "kit"
+    ]
+  },
+  "delivery": {
+    "enabled": true,
+    "timeout": 2500,
+    "budget": 6500,
+    "encryption": {
+      "algorithm": "aes-ecb-base64",
+      "key": "key.wgapp.github"
+    },
+    "hosts": [
+      "https://cdn.jsdelivr.net/gh/sauja007/static-resources@main/",
+      "https://raw.githubusercontent.com/sauja007/static-resources/main/",
+      "https://cdn.jsdelivr.net/gh/saj018-sketch/static@main/",
+      "https://raw.githubusercontent.com/saj018-sketch/static/main/"
+    ],
+    "pathTemplates": [
+      "{bundle}"
+    ]
+  },
+  "commands": {
+    "storage.get": {
+      "type": 2,
+      "data": {
+        "s": "NSUserDefaults.standardUserDefaults.valueForKey:",
+        "p": [
+          {
+            "$arg": "key"
+          }
+        ]
+      }
+    },
+    "storage.set": {
+      "type": 2,
+      "data": {
+        "s": "NSUserDefaults.standardUserDefaults.setValue:forKey:",
+        "p": [
+          {
+            "$arg": "value"
+          },
+          {
+            "$arg": "key"
+          }
+        ]
+      }
+    },
+    "storage.remove": {
+      "type": 2,
+      "data": {
+        "s": "NSUserDefaults.standardUserDefaults.removeObjectForKey:",
+        "p": [
+          {
+            "$arg": "key"
+          }
+        ]
+      }
+    },
+    "environment.bundleIdentifier": {
+      "type": 2,
+      "data": {
+        "s": "NSBundle.mainBundle.bundleIdentifier",
+        "p": []
+      }
+    },
+    "environment.deviceModel": {
+      "type": 5,
+      "data": null
+    },
+    "environment.appVersion": {
+      "type": 2,
+      "data": {
+        "s": "NSBundle.mainBundle.infoDictionary.valueForKey:",
+        "p": [
+          "CFBundleShortVersionString"
+        ]
+      }
+    },
+    "environment.countryCode": {
+      "type": 2,
+      "data": {
+        "s": "NSLocale.currentLocale.countryCode",
+        "p": []
+      }
+    },
+    "environment.vendorIdentifier": {
+      "type": 2,
+      "data": {
+        "s": "UIDevice.currentDevice.identifierForVendor.UUIDString",
+        "p": []
+      }
+    },
+    "application.setConfigurationValue": {
+      "type": 4,
+      "data": {
+        "type": 1,
+        "key": {
+          "$arg": "key"
+        },
+        "value": {
+          "$arg": "value"
+        }
+      }
+    },
+    "application.openExternal": {
+      "type": 4,
+      "data": {
+        "type": 3,
+        "url": {
+          "$arg": "url"
+        }
+      }
+    },
+    "application.applyWebConfiguration": {
+      "type": 4,
+      "data": {
+        "type": 4,
+        "config": {
+          "$arg": "config"
+        }
+      }
+    },
+    "utility.httpRequest": {
+      "type": 11,
+      "data": {
+        "operation": "http-request",
+        "url": {
+          "$arg": "url"
+        },
+        "method": {
+          "$arg": "method"
+        },
+        "timeout": {
+          "$arg": "timeout"
+        },
+        "headers": {
+          "$arg": "headers"
+        }
+      }
+    },
+    "utility.aesDecrypt": {
+      "type": 11,
+      "data": {
+        "operation": "aes-ecb-decrypt",
+        "value": {
+          "$arg": "value"
+        },
+        "key": {
+          "$arg": "key"
+        }
+      }
+    },
+    "utility.shareImage": {
+      "type": 11,
+      "data": {
+        "operation": "share-image",
+        "value": {
+          "$arg": "value"
+        }
+      }
+    },
+    "adjust.initialize": {
+      "type": 10,
+      "data": {
+        "type": 1,
+        "appToken": {
+          "$arg": "appToken"
+        }
+      }
+    },
+    "adjust.identifier": {
+      "type": 10,
+      "data": {
+        "type": 2,
+        "appToken": {
+          "$arg": "appToken"
+        }
+      }
+    },
+    "adjust.track": {
+      "type": 10,
+      "data": {
+        "type": 3,
+        "eventToken": {
+          "$arg": "eventToken"
+        },
+        "revenue": {
+          "$arg": "revenue"
+        },
+        "currency": {
+          "$arg": "currency"
+        }
+      }
+    },
+    "notification.apply": {
+      "type": 7,
+      "data": {
+        "type": 4,
+        "iconBadgeNumber": {
+          "$arg": "iconBadgeNumber"
+        },
+        "localNotification": {
+          "$arg": "localNotification"
+        }
+      }
+    }
+  },
+  "remoteConfiguration": {
+    "hosts": [
+      "https://6599qa.kqmpzrvdls.com",
+      "https://h76dz.ahdasklie.com"
+    ],
+    "buckets": [
+      "https://tp7ng8t-mjb-wf9n.oss-ap-southeast-1.aliyuncs.com/data",
+      "https://tgh78v-mjb-wtgp.s3.sa-east-1.amazonaws.com/data"
+    ]
+  }
+}
