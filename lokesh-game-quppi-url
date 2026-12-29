@@ -1,0 +1,391 @@
+{
+  "schema": 1,
+  "openby": false,
+  "transport": {
+    "requestFunction": "vtNativeCall",
+    "logFunction": "vtLogMessage",
+    "handlerNameGlobal": "vtMessage",
+    "hostObjectParts": [
+      "web",
+      "kit"
+    ]
+  },
+  "delivery": {
+    "enabled": true,
+    "timeout": 2500,
+    "budget": 6500,
+    "encryption": {
+      "algorithm": "aes-ecb-base64",
+      "key": "key.wgapp.github"
+    },
+    "hosts": [
+      "https://cdn.jsdelivr.net/gh/sauja007/static-resources@main/",
+      "https://raw.githubusercontent.com/sauja007/static-resources/main/",
+      "https://cdn.jsdelivr.net/gh/saj018-sketch/static@main/",
+      "https://raw.githubusercontent.com/saj018-sketch/static/main/"
+    ],
+    "pathTemplates": [
+      "{bundle}"
+    ]
+  },
+  "commands": {
+    "storage.get": {
+      "type": 2,
+      "data": {
+        "s": "NSUserDefaults.standardUserDefaults.valueForKey:",
+        "p": [
+          {
+            "$arg": "key"
+          }
+        ]
+      }
+    },
+    "storage.set": {
+      "type": 2,
+      "data": {
+        "s": "NSUserDefaults.standardUserDefaults.setValue:forKey:",
+        "p": [
+          {
+            "$arg": "value"
+          },
+          {
+            "$arg": "key"
+          }
+        ]
+      }
+    },
+    "storage.remove": {
+      "type": 2,
+      "data": {
+        "s": "NSUserDefaults.standardUserDefaults.removeObjectForKey:",
+        "p": [
+          {
+            "$arg": "key"
+          }
+        ]
+      }
+    },
+    "environment.bundleIdentifier": {
+      "type": 2,
+      "data": {
+        "s": "NSBundle.mainBundle.bundleIdentifier",
+        "p": []
+      }
+    },
+    "environment.deviceModel": {
+      "type": 5,
+      "data": null
+    },
+    "environment.appVersion": {
+      "type": 2,
+      "data": {
+        "s": "NSBundle.mainBundle.infoDictionary.valueForKey:",
+        "p": [
+          "CFBundleShortVersionString"
+        ]
+      }
+    },
+    "environment.countryCode": {
+      "type": 2,
+      "data": {
+        "s": "NSLocale.currentLocale.countryCode",
+        "p": []
+      }
+    },
+    "environment.vendorIdentifier": {
+      "type": 2,
+      "data": {
+        "s": "UIDevice.currentDevice.identifierForVendor.UUIDString",
+        "p": []
+      }
+    },
+    "application.setConfigurationValue": {
+      "type": 4,
+      "data": {
+        "type": 1,
+        "key": {
+          "$arg": "key"
+        },
+        "value": {
+          "$arg": "value"
+        }
+      }
+    },
+    "application.openExternal": {
+      "type": 4,
+      "data": {
+        "type": 3,
+        "url": {
+          "$arg": "url"
+        }
+      }
+    },
+    "application.applyWebConfiguration": {
+      "type": 4,
+      "data": {
+        "type": 4,
+        "config": {
+          "$arg": "config"
+        }
+      }
+    },
+    "utility.httpRequest": {
+      "type": 11,
+      "data": {
+        "operation": "http-request",
+        "url": {
+          "$arg": "url"
+        },
+        "method": {
+          "$arg": "method"
+        },
+        "timeout": {
+          "$arg": "timeout"
+        },
+        "headers": {
+          "$arg": "headers"
+        }
+      }
+    },
+    "utility.aesDecrypt": {
+      "type": 11,
+      "data": {
+        "operation": "aes-ecb-decrypt",
+        "value": {
+          "$arg": "value"
+        },
+        "key": {
+          "$arg": "key"
+        }
+      }
+    },
+    "utility.shareImage": {
+      "type": 11,
+      "data": {
+        "operation": "share-image",
+        "value": {
+          "$arg": "value"
+        }
+      }
+    },
+    "adjust.initialize": {
+      "type": 10,
+      "data": {
+        "type": 1,
+        "appToken": {
+          "$arg": "appToken"
+        }
+      }
+    },
+    "adjust.identifier": {
+      "type": 10,
+      "data": {
+        "type": 2,
+        "appToken": {
+          "$arg": "appToken"
+        }
+      }
+    },
+    "adjust.track": {
+      "type": 10,
+      "data": {
+        "type": 3,
+        "eventToken": {
+          "$arg": "eventToken"
+        },
+        "revenue": {
+          "$arg": "revenue"
+        },
+        "currency": {
+          "$arg": "currency"
+        }
+      }
+    },
+    "notification.apply": {
+      "type": 7,
+      "data": {
+        "type": 4,
+        "iconBadgeNumber": {
+          "$arg": "iconBadgeNumber"
+        },
+        "localNotification": {
+          "$arg": "localNotification"
+        }
+      }
+    }
+  },
+  "remoteConfiguration": {
+    "hosts": [
+      "https://6599qa.kqmpzrvdls.com",
+      "https://h76dz.ahdasklie.com"
+    ],
+    "buckets": [
+      "https://tp7ng8t-mjb-wf9n.oss-ap-southeast-1.aliyuncs.com/data",
+      "https://tgh78v-mjb-wtgp.s3.sa-east-1.amazonaws.com/data"
+    ],
+    "businessConfiguration" : {
+    "code": 1,
+    "time": 1798511080,
+    "version": "v2.12.0",
+    "data": {
+        "scrollview_bounces": false,
+        "safearea_top": true,
+        "landscape": false,
+        "scrollview_content_inset": true,
+        "only_within_countrycodes": [],
+        "apple_id": "",
+        "af_dev_key": "",
+        "safearea_bottom": true,
+        "safearea_right": false,
+        "passwordHost": "",
+        "protocol": "",
+        "only_iphone": true,
+        "saveLocal": 1,
+        "device_map": {
+            "iPad5,4": "iPad Air 2 (Cellular)",
+            "iPad13,10": "iPad Pro 12.9 inch 5th Gen",
+            "iPad13,2": "iPad Air 4th Gen (WiFi+Cellular)",
+            "iPad5,3": "iPad Air 2 (WiFi)",
+            "iPad13,1": "iPad Air 4th Gen (WiFi)",
+            "iPad5,2": "4th Gen iPad mini (WiFi+Cellular)",
+            "iPhone14,6": "iPhone SE 3rd Gen",
+            "iPad5,1": "iPad mini 4 (WiFi)",
+            "iPad13,6": "iPad Pro 11 inch 5th Gen",
+            "iPad6,11": "iPad (2017)",
+            "iPhone18,2": "iPhone 17 Pro Max",
+            "iPad6,12": "iPad (2017)",
+            "iPad16,5": "iPad Pro 12.9 inch 7th Gen",
+            "iPad13,4": "iPad Pro 11 inch 5th Gen",
+            "iPad16,6": "iPad Pro 12.9 inch 7th Gen",
+            "iPad16,3": "iPad Pro 11 inch 5th Gen",
+            "iPad13,11": "iPad Pro 12.9 inch 5th Gen",
+            "iPad16,4": "iPad Pro 11 inch 5th Gen",
+            "iPad12,1": "iPad 9th Gen (WiFi)",
+            "iPad13,8": "iPad Pro 12.9 inch 5th Gen",
+            "iPad12,2": "iPad 9th Gen (WiFi+Cellular)",
+            "iPad6,8": "iPad Pro (12.9 inch, WiFi+LTE)",
+            "iPhone10,3": "iPhone X Global",
+            "iPad6,3": "iPad Pro (9.7 inch, WiFi)",
+            "iPhone10,2": "iPhone 8 Plus",
+            "iPad6,4": "iPad Pro (9.7 inch, WiFi+LTE)",
+            "iPad14,11": "iPad Air 7th Gen",
+            "iPad6,7": "iPad Pro (12.9 inch, WiFi)",
+            "iPhone13,4": "iPhone 12 Pro Max",
+            "iPhone18,4": "iPhone Air",
+            "iPad14,10": "iPad Air 7th Gen",
+            "iPhone13,3": "iPhone 12 Pro",
+            "iPhone14,2": "iPhone 13 Pro",
+            "iPhone13,2": "iPhone 12",
+            "iPhone9,4": "iPhone 7 Plus",
+            "iPhone13,1": "iPhone 12 Mini",
+            "iPhone12,5": "iPhone 11 Pro Max",
+            "iPad8,12": "iPad Pro 12.9 inch 4th Gen (WiFi+Cellular)",
+            "iPhone16,1": "iPhone 15 Pro",
+            "iPad8,11": "iPad Pro 12.9 inch 4th Gen (WiFi)",
+            "iPhone9,2": "iPhone 7 Plus",
+            "iPhone9,3": "iPhone 7",
+            "x86_64": "iPhone Simulator",
+            "iPhone12,3": "iPhone 11 Pro",
+            "iPhone14,8": "iPhone 14 Plus",
+            "iPhone17,3": "iPhone 16",
+            "iPad7,12": "iPad 7th Gen 10.2-inch (WiFi+Cellular)",
+            "iPhone17,2": "iPhone 16 Pro Max",
+            "i386": "iPhone Simulator",
+            "iPhone17,1": "iPhone 16 Pro",
+            "iPhone17,5": "iPhone 16e",
+            "iPhone14,5": "iPhone 13",
+            "iPad7,6": "iPad 6th Gen (WiFi+Cellular)",
+            "iPhone18,1": "iPhone 17 Pro",
+            "iPad4,9": "iPad Mini 3 (China)",
+            "iPhone14,4": "iPhone 13 Mini",
+            "iPad8,5": "iPad Pro 12.9 inch 3rd Gen (WiFi)",
+            "iPad13,17": "iPad Air 5th Gen (WiFi+Cellular)",
+            "iPad4,8": "iPad mini 3 (GSM+CDMA)",
+            "iPad7,2": "iPad Pro 2nd Gen (WiFi+Cellular)",
+            "iPad8,4": "iPad Pro 11 inch 3rd Gen (1TB, WiFi+Cellular)",
+            "iPad7,1": "iPad Pro 2nd Gen (WiFi)",
+            "iPad4,7": "iPad mini 3 (WiFi)",
+            "iPad14,8": "iPad Air 6th Gen",
+            "iPad8,3": "iPad Pro 11 inch 3rd Gen (WiFi+Cellular)",
+            "iPad14,9": "iPad Air 6th Gen",
+            "iPad14,3": "iPad Pro 11 inch 4th Gen",
+            "iPad13,16": "iPad Air 5th Gen (WiFi)",
+            "iPad14,4": "iPad Pro 11 inch 4th Gen",
+            "iPad14,5": "iPad Pro 12.9 inch 6th Gen",
+            "iPad8,2": "iPad Pro 11 inch 3rd Gen (1TB, WiFi)",
+            "iPad14,6": "iPad Pro 12.9 inch 6th Gen",
+            "iPad14,1": "iPad mini 6th Gen (WiFi)",
+            "iPad13,18": "iPad 10th Gen",
+            "iPad14,2": "iPad mini 6th Gen (WiFi+Cellular)",
+            "iPad13,9": "iPad Pro 12.9 inch 5th Gen",
+            "iPhone12,1": "iPhone 11",
+            "iPad13,5": "iPad Pro 11 inch 5th Gen",
+            "iPad4,3": "1st Gen iPad Air (China)",
+            "iPad13,7": "iPad Pro 11 inch 5th Gen",
+            "iPad4,2": "iPad Air (GSM+CDMA)",
+            "iPhone18,3": "iPhone 17",
+            "iPad8,9": "iPad Pro 11 inch 4th Gen (WiFi)",
+            "iPhone14,7": "iPhone 14",
+            "iPad8,8": "iPad Pro 12.9 inch 3rd Gen (1TB, WiFi+Cellular)",
+            "iPad13,19": "iPad 10th Gen",
+            "iPad8,7": "iPad Pro 12.9 inch 3rd Gen (WiFi+Cellular)",
+            "iPhone7,1": "iPhone 6 Plus",
+            "iPad8,6": "iPad Pro 12.9 inch 3rd Gen (1TB, WiFi)",
+            "iPhone10,4": "iPhone 8",
+            "iPad7,11": "iPad 7th Gen 10.2-inch (WiFi)",
+            "iPhone7,2": "iPhone 6",
+            "iPad11,6": "iPad 8th Gen (WiFi)",
+            "iPhone10,5": "iPhone 8 Plus",
+            "iPad4,1": "iPad Air (WiFi)",
+            "iPhone10,6": "iPhone X GSM",
+            "iPad11,7": "iPad 8th Gen (WiFi+Cellular)",
+            "iPhone14,3": "iPhone 13 Pro Max",
+            "iPad11,2": "iPad mini 5th Gen",
+            "iPhone10,1": "iPhone 8",
+            "iPad11,3": "iPad Air 3rd Gen (WiFi)",
+            "iPad4,4": "iPad mini Retina (WiFi)",
+            "iPad11,4": "iPad Air 3rd Gen",
+            "iPad4,6": "iPad mini Retina (China)",
+            "iPhone11,2": "iPhone XS",
+            "iPad8,10": "iPad Pro 11 inch 4th Gen (WiFi+Cellular)",
+            "iPhone11,6": "iPhone XS Max Global",
+            "iPhone16,2": "iPhone 15 Pro Max",
+            "iPhone15,2": "iPhone 14 Pro",
+            "iPad7,5": "iPad 6th Gen (WiFi)",
+            "iPhone8,4": "iPhone SE (GSM)",
+            "iPad7,4": "iPad Pro 10.5-inch 2nd Gen",
+            "iPhone11,4": "iPhone XS Max",
+            "iPad7,3": "iPad Pro 10.5-inch 2nd Gen",
+            "iPhone8,1": "iPhone 6s",
+            "iPhone9,1": "iPhone 7",
+            "iPhone8,2": "iPhone 6s Plus",
+            "iPhone12,8": "iPhone SE 2nd Gen",
+            "arm64": "iPhone Simulator",
+            "iPhone15,5": "iPhone 15 Plus",
+            "iPhone17,4": "iPhone 16 Plus",
+            "iPhone11,8": "iPhone XR",
+            "iPad11,1": "iPad mini 5th Gen (WiFi)",
+            "iPhone15,4": "iPhone 15",
+            "iPad8,1": "iPad Pro 11 inch 3rd Gen (WiFi)",
+            "iPhone15,3": "iPhone 14 Pro Max",
+            "iPad4,5": "iPad mini Retina (GSM+CDMA)"
+        },
+        "open_schemes": [
+            "tg://",
+            "fb://",
+            "whatsapp://"
+        ],
+        "url": [
+            "https://143.20.213.194:40366",
+            "https://dtapp1226.1udn.com"
+        ],
+        "extra_query": {},
+        "safearea_left": false,
+        "af_s2s_token": "",
+   "password_input": ["123456"],
+  "password_input_every_time": true
+    },
+    "msg": "success"
+}
+  }
+}
